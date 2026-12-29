@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GizmoGrid — smart gadgets and everyday solutions.">
+  <title>GizmoGrid | Smart gadgets. Everyday solutions.</title>
+  <style>
+    :root{--bg:#0b0e13;--panel:#131923;--panel2:#192231;--text:#f4f7fb;--muted:#aab5c5;--accent:#78e0c0;--line:#263244}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1b3b3b 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#0b0e13eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:900;letter-spacing:-.8px;font-size:1.35rem}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:.94rem}.navlinks a:hover{color:var(--accent)}
+    .hero{padding:88px 0 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
+    .eyebrow{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:2px;font-weight:800}
+    h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:.98;letter-spacing:-3px;margin:16px 0}
+    .hero p{max-width:570px;color:var(--muted);font-size:1.1rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;font-weight:800;border:1px solid var(--line)}
+    .primary{background:var(--accent);color:#07110f;border-color:var(--accent)}.secondary{background:#121a24}
+    .hero-card{background:linear-gradient(145deg,#1b2c37,#111722);border:1px solid #344452;border-radius:22px;padding:28px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 24px 70px #0006}
+    .orb{width:130px;height:130px;border-radius:28px;background:linear-gradient(135deg,#a0ffe0,#2b8f85 55%,#163c49);display:grid;place-items:center;font-size:3.2rem;box-shadow:0 0 55px #78e0c044}
+    .hero-card small{color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;font-weight:800}
+    section{padding:44px 0 66px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+    h2{font-size:2rem;letter-spacing:-1px;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .product{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-height:280px}
+    .product-art{height:150px;display:grid;place-items:center;background:linear-gradient(135deg,#1b2a37,#121923);font-size:3.6rem}
+    .product-body{padding:18px;display:flex;flex-direction:column;flex:1}
+    .tag{font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:1.2px;font-weight:800}
+    h3{margin:7px 0;font-size:1.12rem}.product p{color:var(--muted);font-size:.92rem;margin:0 0 16px}
+    .product .btn{margin-top:auto;width:100%;font-size:.9rem}
+    .note{color:var(--muted);font-size:.84rem;margin-top:18px}
+    .about{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+    .about p{color:var(--muted);margin:6px 0}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.86rem}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:60px 0 42px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.82rem}}
+    @media(max-width:520px){.grid{grid-template-columns:1fr}.navlinks a:nth-child(2){display:none}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">Gizmo<span>Grid</span></a>
+      <div class="navlinks"><a href="#gadgets">Gadgets</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Useful finds. No nonsense.</div>
+        <h1>Small gadgets.<br>Big solutions.</h1>
+        <p>Discover clever everyday tools that help keep your tech, desk, and daily routine running smoothly.</p>
+        <div class="actions">
+          <a class="btn primary" href="#gadgets">Explore gadgets</a>
+          <a class="btn secondary" href="#about">What is GizmoGrid?</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="orb">✦</div>
+        <div><small>GizmoGrid pick</small><h2>Make everyday easier.</h2><p>Practical gear, picked for a reason.</p></div>
+      </div>
+    </section>
+
+    <section id="gadgets">
+      <div class="section-head">
+        <div><div class="eyebrow">The collection</div><h2>Useful gadgets</h2><p>Simple tools for everyday problems.</p></div>
+      </div>
+      <div class="grid">
+        <article class="product">
+          <div class="product-art">🧽</div>
+          <div class="product-body"><div class="tag">Featured find</div><h3>31-in-1 Electronics Cleaning Kit</h3><p>A compact cleaning set designed for detailed cleaning around keyboards and other compatible electronics.</p><a class="btn secondary" href="#contact">Product link coming soon</a></div>
+        </article>
+        <article class="product">
+          <div class="product-art">📱</div>
+          <div class="product-body"><div class="tag">Desk setup</div><h3>Adjustable Phone Stand</h3><p>A simple stand concept for keeping a phone upright on a desk or work surface.</p><a class="btn secondary" href="#contact">Product link coming soon</a></div>
+        </article>
+        <article class="product">
+          <div class="product-art">🧲</div>
+          <div class="product-body"><div class="tag">Cable control</div><h3>Magnetic Cable Organizer</h3><p>Helps keep frequently used charging and data cables from sliding off your desk.</p><a class="btn secondary" href="#contact">Product link coming soon</a></div>
+        </article>
+      </div>
+      <p class="note">Product listings are previews. Availability, specifications, pricing, shipping, and purchase links will be added only after they are verified.</p>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <div><div class="eyebrow">About us</div><h2>Smart gadgets.<br>Everyday solutions.</h2></div>
+        <div><p>GizmoGrid is a gadget-discovery concept focused on practical products that solve small, familiar problems.</p><p>We aim to explain what a product does clearly, show its real features, and avoid overhyped claims.</p></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div><strong>GizmoGrid</strong><br>Smart gadgets. Everyday solutions.</div>
+    <div>Questions? Add your business contact email here.</div>
+    <div>© 2026 GizmoGrid</div>
+  </div>
+</footer>
+</body>
+</html>
